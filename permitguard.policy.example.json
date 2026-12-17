@@ -1,0 +1,8 @@
+{
+  "max_slippage_bps": 100,
+  "hardware_2fa_admin_mode": false,
+  "max_agent_blast_radius_usd": 50000.0,
+  "eip7702_delegate_allowlist": [
+    "0x75cf11467937ce3f2f357ce24ffc3dbf8fd5c226"
+  ]
+}

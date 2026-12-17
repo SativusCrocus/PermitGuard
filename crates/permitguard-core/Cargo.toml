@@ -1,0 +1,11 @@
+[package]
+name = "permitguard-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Sub-50ms non-custodial EVM/SVM transaction & AI-agent blast-radius firewall core"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }

@@ -1,0 +1,14 @@
+name = "permitguard-edge"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "permitguard-prod"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[vars]
+PUBLIC_WEB_ORIGIN = "https://permitguard.dev"
+STRIPE_PRICE_PRO_MONTHLY = "price_permitguard_pro_49_monthly"
+STRIPE_PRICE_API_MONTHLY = "price_permitguard_api_299_monthly"

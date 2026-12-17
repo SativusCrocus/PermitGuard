@@ -1,0 +1,37 @@
+name: PermitGuard CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust-test-and-wasm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain & wasm32 target
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+          components: clippy
+
+      - name: Run Rust unit & red-team invariant tests (INV-01..INV-05)
+        run: cargo test --workspace --all-targets
+
+      - name: Build native CLI & JSON-RPC proxy
+        run: cargo build -p permitguard-cli --release
+
+      - name: Build zero-upload browser WASM target
+        run: cargo build --target wasm32-unknown-unknown -p permitguard-wasm --release
+
+      - name: Verify CLI red-team demos emit SIGNATURE NEVER PRODUCED & <4.2KB SVG
+        run: |
+          for demo in bybit eip7702 permit2 solana_clock; do
+            svg=$(./target/release/permitguard demo "$demo" --svg)
+            echo "$svg" | grep -q "SIGNATURE NEVER PRODUCED"
+            bytes=$(printf "%s" "$svg" | wc -c)
+            echo "Demo $demo SVG size: $bytes bytes"
+            test "$bytes" -lt 4200
+          done

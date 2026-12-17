@@ -1,0 +1,19 @@
+[package]
+name = "permitguard-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PermitGuard native CLI, local JSON-RPC firewall proxy, and MCP server"
+
+[[bin]]
+name = "permitguard"
+path = "src/main.rs"
+
+[dependencies]
+permitguard-core = { path = "../permitguard-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }
+tokio = { workspace = true }
+axum = { workspace = true }
+clap = { workspace = true }

@@ -1,0 +1,14 @@
+[package]
+name = "permitguard-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Zero-upload, zero-glue browser WASM build of PermitGuard firewall core"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+permitguard-core = { path = "../permitguard-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }

@@ -1,0 +1,11 @@
+services:
+  permitguard-proxy:
+    build: .
+    container_name: permitguard-proxy
+    ports:
+      - "127.0.0.1:8545:8545"
+    command: ["proxy", "--port", "8545", "--max-slippage-bps", "100"]
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
