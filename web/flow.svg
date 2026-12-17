@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 255" font-family="monospace" font-size="12" fill="#175d50">
+<style>@media(prefers-reduced-motion:no-preference){.trail{animation:dash 4s linear infinite}.sheet{animation:lift 4s ease-in-out infinite alternate}@keyframes dash{to{stroke-dashoffset:-96}}@keyframes lift{to{transform:translateY(-8px)}}}</style>
+<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".85" fill="#85a69b"/></pattern><path id="plate" d="M-106 0Q-110 -3 -104 -6L-8 -51Q0 -55 8 -51L104 -6Q110 -3 106 0L8 48Q0 52 -8 48Z"/><linearGradient id="g"><stop stop-color="#c5f492"/><stop offset="1" stop-color="#72d2ac"/></linearGradient></defs>
+<rect width="550" height="255" fill="url(#dots)" opacity=".48"/>
+<g stroke="#0c7058" fill="none"><path class="trail" stroke-dasharray="3 5" stroke-width="2" d="M8 46H98L265 126V187L360 143H540"/>
+<g transform="translate(265 189)"><use href="#plate" y="7" fill="#103e36"/><use href="#plate" fill="#328776"/><use href="#plate" y="-50" fill="#e6faf0" fill-opacity=".85"/><use href="#plate" y="-57" fill="url(#g)"/><path stroke-width="3" d="m-39 -59 33 -16m-22 22 33 -16m-22 22 33 -16m-22 22 33 -16m-22 22 33 -16"/>
+<g class="sheet"><use href="#plate" y="-108" fill="#b8ded4"/><use href="#plate" y="-115" fill="#f9fff7"/><path fill="#006a53" d="m-39 -115 39 -18 39 18Q32 -95 0 -94Q-32 -95 -39 -115"/><path stroke="#c5f492" stroke-width="4" d="m-16 -113 12 6 21 -11"/></g></g>
+<path d="M310 44H403M187 143H98M319 208H403"/><g fill="#056650"><circle cx="310" cy="44" r="3"/><circle cx="187" cy="143" r="3"/><circle cx="319" cy="208" r="3"/></g></g>
+<text x="410" y="48">01 / Input</text><text x="9" y="147">02 / Policy</text><text x="410" y="212">03 / Receipt</text></svg>
