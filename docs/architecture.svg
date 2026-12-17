@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 330" font-family="Arial,sans-serif" fill="#133a32">
+<style>
+@media(prefers-reduced-motion:no-preference){
+.path{animation:stream 2s linear infinite}
+.stage{animation:step 8s ease-in-out infinite}
+.b{animation-delay:2s}.c{animation-delay:4s}.d{animation-delay:6s}
+@keyframes step{0%,25%,100%{fill:#fff}10%,18%{fill:#bff1cb}}
+@keyframes stream{to{stroke-dashoffset:-52}}
+}
+</style>
+<rect width="980" height="330" rx="18" fill="#f6f6ef"/>
+<text x="32" y="42" font-size="15" font-weight="bold" letter-spacing="2">PERMITGUARD　 /　 LOCAL EXECUTION</text>
+<rect x="260" y="68" width="460" height="200" fill="#e2ede4" rx="15"/>
+<text x="490" y="98" text-anchor="middle" font-size="15">Web Worker　 ·　 Rust compiled to WASM</text>
+<path class="path" d="M125 173H866" stroke="#008363" stroke-width="4" stroke-dasharray="7 6"/>
+<g fill="white" stroke="#9eb7a9">
+<rect class="stage" x="30" y="117" width="192" height="112" rx="12"/>
+<rect class="stage b" x="278" y="117" width="192" height="112" rx="12"/>
+<rect class="stage c" x="510" y="117" width="192" height="112" rx="12"/>
+<rect class="stage d" x="758" y="117" width="192" height="112" rx="12"/>
+</g>
+<g text-anchor="middle" font-size="21" font-weight="bold">
+<text x="126" y="165">01　Sample</text><text x="374" y="165">02　Model</text><text x="606" y="165">03　Check</text><text x="854" y="165">04　Review</text>
+</g>
+<g text-anchor="middle" font-size="16"><text x="126" y="195">Case + settings</text><text x="374" y="195">Asset changes</text><text x="606" y="195">Policy rules</text><text x="854" y="195">Verdict + receipt</text></g>
+<text x="490" y="302" text-anchor="middle" font-size="16">Separate decoder path　 ·　 EVM calldata → ABI parameters and risk tags</text>
+</svg>
